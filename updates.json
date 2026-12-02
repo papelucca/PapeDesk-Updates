@@ -1,11 +1,15 @@
 {
   "stable": {
-    "version": "1.1.37",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.37/PapeDesk_Alfa_Setup_1.1.37.exe",
-    "sha256": "ad45f568cae170b5e30bea278b8ff4187bf9068ab508cec058ae7ad519fd33c9",
+    "version": "1.1.38",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.38/PapeDesk_Alfa_Setup_1.1.38.exe",
+    "sha256": "633364c62cb1dba32aa36ef39b152b1e2d9f1488123cdf5bcd5cf307db0ded9f",
     "publishedAt": "2026-12-02",
     "releaseNotes": [
-      "Primeira versão publicada no canal oficial de atualizações do PapeDesk."
+      "Verificação automática de novas versões ao iniciar o aplicativo.",
+      "Download automático quando uma nova versão é encontrada.",
+      "Exibição do progresso do download.",
+      "Verificação de integridade do instalador por SHA-256.",
+      "Confirmação do usuário antes de iniciar a instalação."
     ]
   },
   "beta": null
