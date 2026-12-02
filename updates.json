@@ -1,15 +1,14 @@
 {
   "stable": {
-    "version": "1.1.38",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.38/PapeDesk_Alfa_Setup_1.1.38.exe",
-    "sha256": "633364c62cb1dba32aa36ef39b152b1e2d9f1488123cdf5bcd5cf307db0ded9f",
+    "version": "1.1.42",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.42/PapeDesk_Alfa_Setup_1.1.42.exe",
+    "sha256": "aefb816a7bd5a8319bdc1cbb7ad95cece6d1a7cfd09211a15dc170eb5edbd9cd",
     "publishedAt": "2026-12-02",
     "releaseNotes": [
-      "Verificação automática de novas versões ao iniciar o aplicativo.",
-      "Download automático quando uma nova versão é encontrada.",
-      "Exibição do progresso do download.",
-      "Verificação de integridade do instalador por SHA-256.",
-      "Confirmação do usuário antes de iniciar a instalação."
+      "Novo botão FINALIZAR PEDIDO, que alterna para AGUARDANDO RETIRADA e permite desfazer a marcação clicando novamente.",
+      "O botão ENTREGUE continua separado e arquiva o pedido no histórico mensal.",
+      "Adicionado botão SOBRE O APP nas Configurações, com apresentação e créditos do PapeDesk.",
+      "Notas de atualização específicas da versão 1.1.42."
     ]
   },
   "beta": null
