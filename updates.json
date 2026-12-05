@@ -1,14 +1,16 @@
 {
   "stable": {
-    "version": "1.1.42",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.42/PapeDesk_Alfa_Setup_1.1.42.exe",
-    "sha256": "aefb816a7bd5a8319bdc1cbb7ad95cece6d1a7cfd09211a15dc170eb5edbd9cd",
-    "publishedAt": "2026-12-02",
+    "version": "1.1.51",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/1.1.51/PapeDesk_Alfa_Setup_1.1.51.exe",
+    "sha256": "6d8fffa0dfffe526a3779372bf9bd132fd0cf4b43f074913d41131ba02dd065c",
+    "publishedAt": "2026-12-05",
     "releaseNotes": [
-      "Novo botão FINALIZAR PEDIDO, que alterna para AGUARDANDO RETIRADA e permite desfazer a marcação clicando novamente.",
-      "O botão ENTREGUE continua separado e arquiva o pedido no histórico mensal.",
-      "Adicionado botão SOBRE O APP nas Configurações, com apresentação e créditos do PapeDesk.",
-      "Notas de atualização específicas da versão 1.1.42."
+      "Personalização das cores das fontes: textos principais, textos secundários e títulos, com salvamento automático.",
+      "Novo painel flutuante de Clientes, com cadastro de nome, telefone, CPF opcional e endereço, além de pesquisa e seleção automática na Agenda.",
+      "Orçamentos podem ser convertidos em pedidos agendados, reaproveitando cliente, produtos, quantidades, valores e observações.",
+      "Melhorias visuais no painel de Clientes e nas janelas de novidades, com rolagem própria e botão de fechar sempre visível.",
+      "Nova janela ilustrada de atualização, exibida quando uma nova versão é encontrada, com as opções Lembrar depois e Baixar e atualizar agora.",
+      "Download iniciado após confirmação do usuário, com acompanhamento do progresso e verificação de integridade SHA-256."
     ]
   },
   "beta": null
