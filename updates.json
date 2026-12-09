@@ -1,14 +1,19 @@
+
 {
   "stable": {
-    "version": "1.1.55",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/1.1.55/PapeDesk_Alfa_Setup_1.1.55.exe",
-    "sha256": "fe5241436c7db99f3ef856fef815e214d9b4512baad275bc350b4f5eb3f6b735",
-    "publishedAt": "2026-12-08",
+    "version": "1.1.58",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.58/PapeDesk_Beta_Setup_1.1.58.exe",
+    "sha256": "251527a87cd5603494f33c6a6f1811b715ecf029acb57fd0b3e6f6b9198a1f31",
+    "publishedAt": "2026-12-09",
     "releaseNotes": [
-      "Nome do cliente em destaque na Agenda.",
-      "Cancelamento de pedidos com confirmação.",
-      "Botão X reposicionado no canto superior direito.",
-      "Pedidos cancelados preservados no Histórico e pagamentos mantidos."
+      "Transição da identidade Alfa para Beta.",
+      "Migração automática dos dados do perfil anterior.",
+      "Integração dos compromissos ao Calendário.",
+      "Cadastro unificado de compromissos.",
+      "Exibição de compromissos na data selecionada.",
+      "Edição, conclusão e arquivamento de compromissos.",
+      "Compromissos independentes do financeiro.",
+      "Preservação dos dados existentes."
     ]
   },
   "beta": null
