@@ -1,19 +1,16 @@
 
 {
   "stable": {
-    "version": "1.1.58",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.58/PapeDesk_Beta_Setup_1.1.58.exe",
-    "sha256": "251527a87cd5603494f33c6a6f1811b715ecf029acb57fd0b3e6f6b9198a1f31",
-    "publishedAt": "2026-12-09",
+    "version": "1.1.72",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.72/PapeDesk_Beta_Setup_1.1.72.exe",
+    "sha256": "b2bbd83ab26517718b47d7296dc8e82fbd18844f69b0a0d21c2faec609800e8f",
+    "publishedAt": "2026-12-12",
     "releaseNotes": [
-      "Transição da identidade Alfa para Beta.",
-      "Migração automática dos dados do perfil anterior.",
-      "Integração dos compromissos ao Calendário.",
-      "Cadastro unificado de compromissos.",
-      "Exibição de compromissos na data selecionada.",
-      "Edição, conclusão e arquivamento de compromissos.",
-      "Compromissos independentes do financeiro.",
-      "Preservação dos dados existentes."
+      "Novo Catálogo de Produtos.",
+      "Cadastro com até quatro imagens por produto.",
+      "Gerenciamento de categorias e ícones personalizados.",
+      "Melhorias visuais nos ícones do catálogo.",
+      "Demais melhorias implementadas desde a última versão publicada."
     ]
   },
   "beta": null
