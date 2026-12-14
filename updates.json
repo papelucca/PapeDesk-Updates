@@ -1,15 +1,15 @@
 
 {
   "stable": {
-    "version": "1.1.88",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.88/PapeDesk_Beta_Setup_1.1.88.exe",
-    "sha256": "449e698dd22363c1d75995cf6b42b72fc98a3aa0ddc57e8be4b7feeef2939f92",
-    "publishedAt": "2026-12-13",
+    "version": "1.1.96",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.96/PapeDesk_Beta_Setup_1.1.96.exe",
+    "sha256": "c420e92321783d73b3e204331e576efdfb77fbe7b4eebdb33eb2279d798b8ad6",
+    "publishedAt": "2026-12-14",
     "releaseNotes": [
-      "Atualização do aplicativo.",
-      "Melhorias no sistema de atualização automática.",
-      "Ajustes internos e manutenção.",
-      "Preservação dos dados existentes."
+      "Correção do processo de download dos dados da nuvem.",
+      "Ajustes na aplicação dos snapshots recebidos.",
+      "Preservação dos dados locais durante a restauração.",
+      "Melhorias no sistema de backup automático."
     ]
   },
   "beta": null
