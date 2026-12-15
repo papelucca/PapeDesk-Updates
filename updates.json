@@ -1,15 +1,18 @@
 
 {
   "stable": {
-    "version": "1.1.96",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.96/PapeDesk_Beta_Setup_1.1.96.exe",
-    "sha256": "c420e92321783d73b3e204331e576efdfb77fbe7b4eebdb33eb2279d798b8ad6",
-    "publishedAt": "2026-12-14",
+    "version": "1.1.98",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v1.1.98/PapeDesk_Beta_Setup_1.1.98.exe",
+    "sha256": "071c6607a9f3fcc9b24360be3e17a628e04c6d3305bacaa7a5f32c9d4291b5f5",
+    "publishedAt": "2026-12-15",
     "releaseNotes": [
-      "Correção do processo de download dos dados da nuvem.",
-      "Ajustes na aplicação dos snapshots recebidos.",
-      "Preservação dos dados locais durante a restauração.",
-      "Melhorias no sistema de backup automático."
+      "Organização dos atalhos do cabeçalho.",
+      "Novo menu Mais opções.",
+      "Clientes e Catálogo em acesso rápido.",
+      "Versículo bíblico diário com referência.",
+      "Ajustes responsivos para diferentes resoluções.",
+      "Botão Configurações fixado no canto superior direito.",
+      "Preservação da identificação da loja e do usuário."
     ]
   },
   "beta": null
