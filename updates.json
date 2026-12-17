@@ -2,16 +2,16 @@
   "stable": {
     "version": "2.0",
     "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.0/PapeDesk_Beta_Setup_2.0.0.exe",
-    "sha256": "COLE_AQUI_O_SHA256_DO_INSTALADOR",
+    "sha256": "573df3b12c83391c2b6b6cc5965f27d92b19e61b979614070e8841f714558b82",
     "publishedAt": "2026-12-17",
     "releaseNotes": [
-      "Janela Retiradas redesenhada conforme o mockup.",
+      "Nova janela Retiradas redesenhada conforme o mockup.",
       "Correção dos botões fechar, minimizar e novo.",
       "Melhorias na organização e visualização dos pedidos.",
-      "Status de pedidos padronizados: Retirado e Não retirado.",
-      "Informações de datas previstas e retiradas.",
-      "Instalador em Português do Brasil.",
-      "Identificação visual padronizada para v2.0."
+      "Status padronizados: Retirado e Não retirado.",
+      "Pedidos permanecem na lista até serem marcados como retirados.",
+      "Identificação visual padronizada para v2.0.",
+      "Instalador em Português do Brasil."
     ]
   },
   "beta": null
