@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "2.1",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.1/PapeDesk_Beta_Setup_2.1.0.exe",
-    "sha256": "94a839440e56b912739b17d18f4f478458115c56811a9d380c2286c8b64ec5c6",
-    "publishedAt": "2026-12-18",
+    "version": "2.3",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.3/PapeDesk_Beta_Setup_2.3.0.exe",
+    "sha256": "b7fc2ecc80672f7e174a37dbf09cb82d1c1c7bf0406004b5b0c6169ef7fbf2a0",
+    "publishedAt": "2026-12-19",
     "releaseNotes": [
-      "Restaurada a opção Criar conta na tela de login.",
-      "Corrigida a exibição do botão de cadastro.",
-      "Preservada a integração com Better Auth.",
-      "Mantidas as funcionalidades existentes."
+      "Nova coluna de pagamento na janela Retiradas.",
+      "Identificação visual de pedidos pagos, não pagos e parcialmente pagos.",
+      "Status de pagamento independente do status de retirada.",
+      "Melhorias na organização e visualização dos pedidos."
     ]
   },
   "beta": null
