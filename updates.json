@@ -1,14 +1,17 @@
 {
   "stable": {
-    "version": "2.3",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.3/PapeDesk_Beta_Setup_2.3.0.exe",
-    "sha256": "b7fc2ecc80672f7e174a37dbf09cb82d1c1c7bf0406004b5b0c6169ef7fbf2a0",
-    "publishedAt": "2026-12-19",
+    "version": "2.4",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.4/PapeDesk_Beta_Setup_2.4.0.exe",
+    "sha256": "b8bcfc14041437b9bce4a12ef90be6f1f751491d145fcfde2c4a06875369735d",
+    "publishedAt": "2026-12-21",
     "releaseNotes": [
-      "Nova coluna de pagamento na janela Retiradas.",
-      "Identificação visual de pedidos pagos, não pagos e parcialmente pagos.",
-      "Status de pagamento independente do status de retirada.",
-      "Melhorias na organização e visualização dos pedidos."
+      "Implementada sincronização automática com a nuvem a cada 45 minutos quando houver alterações.",
+      "Adicionado lembrete a cada 2 horas para dados que ainda não foram sincronizados.",
+      "Adicionados os botões Sincronizar agora e Lembrar mais tarde.",
+      "Melhorias na proteção dos dados locais em caso de falha na sincronização.",
+      "Mascote foguete integrado em uma janela funcional do aplicativo.",
+      "Localização automática para previsão do tempo, sem necessidade de confirmação diária.",
+      "Mantida a opção de selecionar manualmente a cidade."
     ]
   },
   "beta": null
