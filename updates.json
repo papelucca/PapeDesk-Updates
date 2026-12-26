@@ -1,17 +1,20 @@
 {
   "stable": {
-    "version": "2.5",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.5/PapeDesk_Beta_Setup_2.5.0.exe",
-    "sha256": "9f6dbcf2c0c2139573e150a53f3f7b020bbaa67723a4a422f41c009a6aea6503",
+    "version": "2.6",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.6/PapeDesk_Beta_Setup_2.6.0.exe",
+    "sha256": "3d73b4eff28c5d4772126ce6c2b24cf0c0efd4b7ad59664fcb2bd3222067ead8",
     "publishedAt": "2026-12-26",
     "releaseNotes": [
-      "Adicionado botão Adicionar item também abaixo da lista de produtos e serviços dos orçamentos.",
-      "Os dois botões compartilham a mesma função e preservam os dados já preenchidos.",
-      "Contador de itens e totais atualizados automaticamente.",
-      "Cards de encomendas da Agenda reorganizados.",
-      "Cliente, valor e situação do pagamento agrupados na faixa inferior.",
-      "Data de entrega mantida em destaque.",
-      "Preservados os botões e fluxos existentes de pagamento, finalização, entrega e cancelamento."
+      "Redesign completo da janela Financeiro.",
+      "Total do Caixa em destaque na parte superior.",
+      "Novo botão para definir e alterar o saldo inicial.",
+      "Reestilização dos cards de Entradas e Saídas.",
+      "Relatório financeiro com impressão em formato A4.",
+      "Novo gráfico diário para identificar os dias de maiores gastos e melhores resultados.",
+      "Identificação automática do dia de maior gasto e do dia de maior lucro líquido.",
+      "Relatório de gastos por categoria e distribuição percentual.",
+      "Movimentações financeiras detalhadas com paginação.",
+      "Preservados os fluxos existentes de entrada, saída, pagamento e demais operações financeiras."
     ]
   },
   "beta": null
