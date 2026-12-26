@@ -1,17 +1,17 @@
 {
   "stable": {
-    "version": "2.4",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.4/PapeDesk_Beta_Setup_2.4.0.exe",
-    "sha256": "b8bcfc14041437b9bce4a12ef90be6f1f751491d145fcfde2c4a06875369735d",
-    "publishedAt": "2026-12-21",
+    "version": "2.5",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.5/PapeDesk_Beta_Setup_2.5.0.exe",
+    "sha256": "AGUARDANDO_HASH_DO_INSTALADOR",
+    "publishedAt": "2026-12-26",
     "releaseNotes": [
-      "Implementada sincronização automática com a nuvem a cada 45 minutos quando houver alterações.",
-      "Adicionado lembrete a cada 2 horas para dados que ainda não foram sincronizados.",
-      "Adicionados os botões Sincronizar agora e Lembrar mais tarde.",
-      "Melhorias na proteção dos dados locais em caso de falha na sincronização.",
-      "Mascote foguete integrado em uma janela funcional do aplicativo.",
-      "Localização automática para previsão do tempo, sem necessidade de confirmação diária.",
-      "Mantida a opção de selecionar manualmente a cidade."
+      "Adicionado botão Adicionar item também abaixo da lista de produtos e serviços dos orçamentos.",
+      "Os dois botões compartilham a mesma função e preservam os dados já preenchidos.",
+      "Contador de itens e totais atualizados automaticamente.",
+      "Cards de encomendas da Agenda reorganizados.",
+      "Cliente, valor e situação do pagamento agrupados na faixa inferior.",
+      "Data de entrega mantida em destaque.",
+      "Preservados os botões e fluxos existentes de pagamento, finalização, entrega e cancelamento."
     ]
   },
   "beta": null
