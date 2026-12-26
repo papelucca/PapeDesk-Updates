@@ -1,20 +1,16 @@
 {
   "stable": {
-    "version": "2.6",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.6/PapeDesk_Beta_Setup_2.6.0.exe",
-    "sha256": "3d73b4eff28c5d4772126ce6c2b24cf0c0efd4b7ad59664fcb2bd3222067ead8",
+    "version": "2.6.1",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.6.1/PapeDesk_Beta_Setup_2.6.1.exe",
+    "sha256": "773de1bf49b81cc1a38aab7a3bd8e4afd86ffe65ade19800c83cb527047de662",
     "publishedAt": "2026-12-26",
     "releaseNotes": [
-      "Redesign completo da janela Financeiro.",
-      "Total do Caixa em destaque na parte superior.",
-      "Novo botão para definir e alterar o saldo inicial.",
-      "Reestilização dos cards de Entradas e Saídas.",
-      "Relatório financeiro com impressão em formato A4.",
-      "Novo gráfico diário para identificar os dias de maiores gastos e melhores resultados.",
-      "Identificação automática do dia de maior gasto e do dia de maior lucro líquido.",
-      "Relatório de gastos por categoria e distribuição percentual.",
-      "Movimentações financeiras detalhadas com paginação.",
-      "Preservados os fluxos existentes de entrada, saída, pagamento e demais operações financeiras."
+      "Removidos elementos decorativos desnecessários do cartão Total do Caixa.",
+      "Layout do saldo simplificado, mantendo apenas as informações financeiras.",
+      "Entradas e Saídas reorganizadas verticalmente.",
+      "Cards de Entradas e Saídas agora ocupam toda a largura disponível.",
+      "Melhor aproveitamento do espaço na janela Financeiro.",
+      "Preservadas as funcionalidades e os eventos dos botões existentes."
     ]
   },
   "beta": null
