@@ -1,18 +1,19 @@
 {
   "stable": {
-    "version": "2.7.2",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.7.2/PapeDesk_Beta_Setup_2.7.2.exe",
-    "sha256": "97bd007f0a6885700e57702e34a5b97accb876198a01318a3b83f758961af407",
+    "version": "2.7.3",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.7.3/PapeDesk_Beta_Setup_2.7.3.exe",
+    "sha256": "06c5e1a458ab9fae58bd51aadd26dd22eb4c8a7708296e2602dd30624bc45864",
     "publishedAt": "2026-12-29",
     "releaseNotes": [
-      "Melhor organização visual dos cards de pedidos.",
-      "Valor e status de pagamento em etiquetas compactas abaixo do nome do cliente.",
-      "Ícones menores e discretos.",
-      "Correção dos ícones meteorológicos do cabeçalho.",
-      "Representação correta de dia e noite.",
-      "Ícones específicos para céu limpo, nublado e chuvoso.",
-      "Atualização automática da representação do clima conforme o horário.",
-      "Preservação das funcionalidades e dos botões existentes."
+      "Novo botão Relatório na janela de visualização dos clientes.",
+      "Relatório comercial personalizado em formato A4.",
+      "Histórico completo de pedidos vinculados ao cliente.",
+      "Identificação dos pagamentos: Pago, Parcial e Não pago.",
+      "Resumo de valores totais, recebidos e em aberto.",
+      "Cabeçalho do relatório reorganizado e compactado.",
+      "Melhor aproveitamento do espaço nas páginas A4.",
+      "Mais pedidos por página, mantendo a legibilidade.",
+      "Opções de impressão e salvamento em PDF."
     ]
   },
   "beta": null
