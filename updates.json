@@ -1,18 +1,18 @@
 {
   "stable": {
-    "version": "2.7.1",
-    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.7.1/PapeDesk_Beta_Setup_2.7.1.exe",
-    "sha256": "a86253b0caaad70674a006ca2209b3a72817779d573755f763643bf4068634bd",
-    "publishedAt": "2026-12-27",
+    "version": "2.7.2",
+    "downloadUrl": "https://github.com/papelucca/PapeDesk-Updates/releases/download/v2.7.2/PapeDesk_Beta_Setup_2.7.2.exe",
+    "sha256": "97bd007f0a6885700e57702e34a5b97accb876198a01318a3b83f758961af407",
+    "publishedAt": "2026-12-29",
     "releaseNotes": [
-      "Novo módulo Romaneios dentro de Mais opções.",
-      "Cadastro, edição, consulta e histórico de romaneios.",
-      "Cadastro de produtos, quantidades e valores unitários.",
-      "Cálculo automático de subtotais e valor total.",
-      "Documento personalizado com a identidade visual de cada usuário.",
-      "Impressão e geração de PDF em formato A4.",
-      "Paginação automática para aproveitar melhor cada folha.",
-      "Correção da exibição do ícone do PapeDesk."
+      "Melhor organização visual dos cards de pedidos.",
+      "Valor e status de pagamento em etiquetas compactas abaixo do nome do cliente.",
+      "Ícones menores e discretos.",
+      "Correção dos ícones meteorológicos do cabeçalho.",
+      "Representação correta de dia e noite.",
+      "Ícones específicos para céu limpo, nublado e chuvoso.",
+      "Atualização automática da representação do clima conforme o horário.",
+      "Preservação das funcionalidades e dos botões existentes."
     ]
   },
   "beta": null
